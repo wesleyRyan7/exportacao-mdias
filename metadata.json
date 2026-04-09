@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Export PDF Processor",
+  "description": "Extracts and processes export data from industrial production PDF files, cross-referencing production lines with observations.",
+  "requestFramePermissions": []
+}
